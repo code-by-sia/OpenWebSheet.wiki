@@ -1,4 +1,8 @@
 Welcome to the OpenWebSheet wiki!
 
 
-### Development guidelines : Link
+### Guidelines: 
+
+[How to use](#) <br />
+[How to develop](#)<br />
+[How to install](#)<br />
